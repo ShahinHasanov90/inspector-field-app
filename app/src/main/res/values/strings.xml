@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inspector Field</string>
+
+    <string name="queue_title">Today\'s inspections</string>
+    <string name="queue_empty">No inspections scheduled</string>
+    <string name="queue_filter_all">All</string>
+    <string name="queue_filter_pending">Pending</string>
+    <string name="queue_filter_in_progress">In progress</string>
+
+    <string name="inspection_start">Start inspection</string>
+    <string name="inspection_clear">Mark cleared</string>
+    <string name="inspection_hold">Place on hold</string>
+    <string name="inspection_seize">Seize</string>
+    <string name="inspection_scan_seal">Scan seal</string>
+    <string name="inspection_add_finding">Add finding</string>
+
+    <string name="findings_hs_code">HS code</string>
+    <string name="findings_quantity">Quantity</string>
+    <string name="findings_notes">Notes</string>
+    <string name="findings_type_discrepancy">Discrepancy</string>
+    <string name="findings_type_damage">Damage</string>
+    <string name="findings_type_suspicious">Suspicious</string>
+    <string name="findings_type_clean">Clean</string>
+    <string name="findings_save">Save finding</string>
+    <string name="findings_capture_photo">Capture photo</string>
+
+    <string name="scanner_title">Scan barcode</string>
+    <string name="scanner_hint">Align the seal or HS code inside the frame</string>
+    <string name="scanner_permission_denied">Camera permission is required</string>
+
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_cleared">Cleared</string>
+    <string name="status_held">Held</string>
+    <string name="status_seized">Seized</string>
+</resources>

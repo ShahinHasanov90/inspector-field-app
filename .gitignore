@@ -1,0 +1,42 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Gradle wrapper jar kept, caches ignored
+/.gradle
+**/build/
+out/
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+lint/intermediates/
+lint/generated/
+lint/outputs/
+lint/tmp/
+
+# Logs
+*.log
+
+# Keystore
+*.jks
+*.keystore
+release.properties
+
+# NDK
+obj/
+
+# Navigation kotlin kapt metadata
+.kapt/

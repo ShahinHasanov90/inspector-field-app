@@ -1,6 +1,6 @@
 # Inspector Field App
 
-Android application for customs inspectors working on the port floor. Provides
+Android application for compliance inspectors working on the port floor. Provides
 an offline-first inspection workflow covering the daily queue, seal and HS code
 scanning via the device camera, photo capture, findings entry, and final
 outcome recording. Completed inspections sync to the backend when connectivity
